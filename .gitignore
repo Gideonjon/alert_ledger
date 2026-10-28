@@ -1,5 +1,4 @@
 node_modules/
-.env
 .dart_tool/
 build/
 .flutter-plugins
@@ -8,3 +7,4 @@ pubspec.lock
 *.iml
 .idea/
 .DS_Store
+config.bat
